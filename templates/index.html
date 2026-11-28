@@ -43,5 +43,14 @@
     <a class="btn" href="https://github.com/Musawer49" rel="noopener">GitHub</a>
   </div>
 </section>
+
+<section class="contact" id="resume">
+  <h2 class="page-title">Resume</h2>
+  <p class="about__text">My CV with skills, education and certifications.</p>
+  <div class="contact__links">
+    <a class="btn btn--primary" href="{{ url_for('static', filename='files/resume.pdf') }}" download>Download CV (PDF)</a>
+    <a class="btn" href="{{ url_for('static', filename='files/resume.pdf') }}" target="_blank" rel="noopener">View in browser</a>
+  </div>
+</section>
 {% endblock %}
 
