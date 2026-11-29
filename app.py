@@ -27,6 +27,9 @@ PROJECTS = [
 def index():
     return render_template("index.html", projects=PROJECTS)
 
+@app.route("/cv")
+def cv():
+    return render_template("Musawer_Ahmed_CV.pdf")
 
 if __name__ == "__main__":
     app.run(debug=True)
