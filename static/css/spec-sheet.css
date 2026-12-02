@@ -379,3 +379,19 @@ html { scroll-behavior: smooth; }
   .hero { flex-direction: column-reverse; align-items: flex-start; gap: 32px; }
   .hero__photo { width: min(260px, 100%); }
 }
+/* Nav links: bold, pop and turn amber on hover */
+.nav__links a {
+  display: inline-block;
+  font-weight: 600;
+  transition: color 0.15s ease, transform 0.15s ease;
+}
+.nav__links a:hover,
+.nav__links a:focus-visible {
+  color: var(--bp-accent);
+  transform: translateY(-2px) scale(1.08);
+}
+@media (prefers-reduced-motion: reduce) {
+  .nav__links a { transition: none; }
+  .nav__links a:hover,
+  .nav__links a:focus-visible { transform: none; }
+}

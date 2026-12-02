@@ -8,10 +8,6 @@
     <h1 class="hero__name">Musawer Ahmed</h1>
     <p class="hero__pitch">I build Python scripts and tools that automate repetitive work.</p>
     <p class="hero__status">Open to paid internships, entry-level roles and remote work · Quetta, Pakistan</p>
-    <div class="hero__buttons">
-      <a class="btn btn--primary" href="#projects">View projects</a>
-      <a class="btn" href="{{ url_for('static', filename='files/resume.pdf') }}" download>Download resume</a>
-    </div>
   </div>
   <figure class="hero__photo">
     <img src="{{ url_for('static', filename='img/profile.jpg') }}" alt="Portrait of Musawer Ahmed" width="800" height="800">
@@ -43,14 +39,4 @@
     <a class="btn" href="https://github.com/Musawer49" rel="noopener">GitHub</a>
   </div>
 </section>
-
-<section class="contact" id="resume">
-  <h2 class="page-title">Resume</h2>
-  <p class="about__text">My CV with skills, education and certifications.</p>
-  <div class="contact__links">
-    <a class="btn btn--primary" href="{{ url_for('static', filename='files/resume.pdf') }}" download>Download CV (PDF)</a>
-    <a class="btn" href="{{ url_for('static', filename='files/resume.pdf') }}" target="_blank" rel="noopener">View in browser</a>
-  </div>
-</section>
 {% endblock %}
-

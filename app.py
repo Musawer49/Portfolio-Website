@@ -18,18 +18,13 @@ PROJECTS = [
         "demo_url": None,
         "image": "expense-tracker.png",
         "image_alt": "Describe what the screenshot shows, e.g. the main window with the expense list and budget summary",
-        "github_url": "https://github.com/Musawer49/[repo-name]",
+        "github_url": "https://github.com/Musawer49/Portfolio-Website",
     },
 ]
-
 
 @app.route("/")
 def index():
     return render_template("index.html", projects=PROJECTS)
-
-@app.route("/cv")
-def cv():
-    return render_template("Musawer_Ahmed_CV.pdf")
 
 if __name__ == "__main__":
     app.run(debug=True)
