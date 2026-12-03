@@ -15,20 +15,26 @@
   </figure>
 </section>
 
-<h2 class="page-title" id="projects">Projects</h2>
-{% for p in projects %}
-  {{ spec_sheet(p, loop.index, loop.length) }}
-{% endfor %}
 <section class="about" id="about">
   <h2 class="page-title">About</h2>
-  <p class="about__text">[3 to 4 sentences: who you are, what you automate, what you are looking for]</p>
+  <p class="about__text">I'm Musawer Ahmed, a computer science graduate and Python automation developer based in Quetta, Pakistan. I currently work as a software tester at a software house, where I check that every feature of a product works as it should. I build Python scripts and tools that remove repetitive work, including a desktop expense tracker and a machine learning project from my final year. I'm looking for a paid internship or entry-level role, in Quetta or remote, where I can work on real projects with other developers.</p>
   <ul class="about__skills" aria-label="Skills">
     <li>Python</li>
     <li>Flask</li>
     <li>Tkinter</li>
-    <li>[add only tools you have really used]</li>
+    <li>Streamlit</li>
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>JavaScript</li>
+    <li>Git and GitHub</li>
+    <li>Manual testing</li>
   </ul>
 </section>
+
+<h2 class="page-title" id="projects">Projects</h2>
+{% for p in projects %}
+  {{ spec_sheet(p, loop.index, loop.length) }}
+{% endfor %}
 
 <section class="contact" id="contact">
   <h2 class="page-title">Contact</h2>
