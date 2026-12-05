@@ -49,13 +49,13 @@
     <div><dt class="spec__label">Stack</dt><dd>{{ p.stack }}</dd></div>
     <div><dt class="spec__label">Time saved</dt><dd class="spec__accent">{{ p.time_saved }}</dd></div>
     <div><dt class="spec__label">Demo</dt><dd>{{ p.demo_label }}</dd></div>
-    <div><dt class="spec__label">Source</dt><dd>GitHub repo</dd></div>
+    <div><dt class="spec__label">Source</dt><dd>{{ "GitHub repo" if p.github_url else "Private project" }}</dd></div>
   </dl>
 
   <footer class="spec__actions">
     <div class="spec__buttons">
       {% if p.demo_url %}<a class="btn btn--primary" href="{{ p.demo_url }}">Run demo</a>{% endif %}
-      <a class="btn" href="{{ p.github_url }}" rel="noopener">View on GitHub</a>
+      {% if p.github_url %}<a class="btn" href="{{ p.github_url }}" rel="noopener">View on GitHub</a>{% endif %}
     </div>
     <div class="spec__titleblock">
       <div>Drawn by: Musawer Ahmed</div>

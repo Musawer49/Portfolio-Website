@@ -395,3 +395,8 @@ html { scroll-behavior: smooth; }
   .nav__links a:hover,
   .nav__links a:focus-visible { transform: none; }
 }
+.spec__shot img {
+  width: auto;
+  max-width: 100%;
+  margin: 0 auto;
+}

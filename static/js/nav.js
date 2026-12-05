@@ -8,6 +8,11 @@ function updateActiveLink() {
       current = link;
     }
   });
+
+  if (window.innerHeight + window.scrollY >= document.body.offsetHeight - 4) {   // new
+    current = links[links.length - 1];                                           // new
+  }                                                                              // new
+
   links.forEach((link) => {
     if (link === current) {
       link.setAttribute("aria-current", "true");
